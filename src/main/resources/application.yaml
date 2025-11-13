@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: enum
+orders:
+  allowed-statuses: [pending, packed, shipped, delivered, returned]
+
